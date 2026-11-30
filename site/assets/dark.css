@@ -849,3 +849,9 @@
 .app-qr img { width: 132px; height: 132px; background: #fff; border-radius: 10px; padding: 6px; }
 .app-qr figcaption { color: #fff; font-weight: 600; max-width: 14ch; font-size: .95rem; }
 @media (max-width: 720px) { .app-qr { display: none; } }
+/* Wizard's Cup: Cyber Monday code strip (auto-hides after the offer ends) */
+.t-deal { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 12px; margin-top: 18px; padding: 12px 16px; max-width: 62ch; border: 2px solid var(--pink, #DE0B83); border-radius: 14px; background: rgba(222,11,131,.12); color: #fff; font-size: 1rem; line-height: 1.45; }
+.t-deal[hidden] { display: none; }
+.t-deal-tag { background: #FDD100; color: #332C2B; font-family: Poppins, sans-serif; font-weight: 800; font-size: .8rem; text-transform: uppercase; letter-spacing: .04em; padding: 4px 10px; border-radius: 999px; }
+.t-deal .t-code { font-family: Poppins, sans-serif; letter-spacing: .04em; color: #FDD100; }
+.t-deal s { opacity: .7; }
