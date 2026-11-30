@@ -855,3 +855,4 @@
 .t-deal-tag { background: #FDD100; color: #332C2B; font-family: Poppins, sans-serif; font-weight: 800; font-size: .8rem; text-transform: uppercase; letter-spacing: .04em; padding: 4px 10px; border-radius: 999px; }
 .t-deal .t-code { font-family: Poppins, sans-serif; letter-spacing: .04em; color: #FDD100; }
 .t-deal s { opacity: .7; }
+.t-signup .promo-art[hidden] { display: none; }
