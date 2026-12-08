@@ -849,6 +849,15 @@
 .app-qr img { width: 132px; height: 132px; background: #fff; border-radius: 10px; padding: 6px; }
 .app-qr figcaption { color: #fff; font-weight: 600; max-width: 14ch; font-size: .95rem; }
 @media (max-width: 720px) { .app-qr { display: none; } }
+/* Loyalty hero: phone mock-up (app launch screen with the wizard logo). Kept upright: the logo is never angled. */
+.loyal-hero-grid { display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: center; gap: 40px 56px; }
+.loyal-phone { position: relative; display: flex; justify-content: center; padding: 10px 20px; }
+.loyal-hero { overflow: hidden; }
+.loyal-phone::before { content: ""; position: absolute; inset: 6% -45%; background: radial-gradient(ellipse 50% 50% at 50% 50%, rgba(222,11,131,.6), rgba(122,59,144,.35) 50%, transparent 100%); filter: blur(24px); z-index: 0; }
+@media (max-width: 880px) {
+  .loyal-hero-grid { grid-template-columns: 1fr; }
+  .loyal-phone { order: 2; }
+}
 /* Wizard's Cup: Cyber Monday code strip (auto-hides after the offer ends) */
 .t-deal { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 12px; margin-top: 18px; padding: 12px 16px; max-width: 62ch; border: 2px solid var(--pink, #DE0B83); border-radius: 14px; background: rgba(222,11,131,.12); color: #fff; font-size: 1rem; line-height: 1.45; }
 .t-deal[hidden] { display: none; }
@@ -856,3 +865,12 @@
 .t-deal .t-code { font-family: Poppins, sans-serif; letter-spacing: .04em; color: #FDD100; }
 .t-deal s { opacity: .7; }
 .t-signup .promo-art[hidden] { display: none; }
+
+/* Loyalty hero: real app screenshot (from Per Diem) replaces the drawn phone */
+.loyal-app-shot { position: relative; z-index: 1; display: block; width: 330px; height: auto; filter: drop-shadow(0 18px 40px rgba(0,0,0,.45)); }
+@media (max-width: 880px) { .loyal-app-shot { width: 250px; } }
+/* Loyalty: tighten the gap between the hero and the 01/02/03 tiles */
+.loyal-hero { padding-bottom: 28px; }
+.loyal-hero + .band { padding-top: 36px; }
+.loyal-app-shot { width: 300px; }
+@media (max-width: 880px) { .loyal-app-shot { width: 250px; } }
