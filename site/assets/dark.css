@@ -869,3 +869,8 @@
 /* Loyalty hero: real app screenshot (from Per Diem) replaces the drawn phone */
 .loyal-app-shot { position: relative; z-index: 1; display: block; width: 330px; height: auto; filter: drop-shadow(0 18px 40px rgba(0,0,0,.45)); }
 @media (max-width: 880px) { .loyal-app-shot { width: 250px; } }
+/* Loyalty: tighten the gap between the hero and the 01/02/03 tiles */
+.loyal-hero { padding-bottom: 28px; }
+.loyal-hero + .band { padding-top: 36px; }
+.loyal-app-shot { width: 300px; }
+@media (max-width: 880px) { .loyal-app-shot { width: 250px; } }
