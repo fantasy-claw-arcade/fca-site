@@ -874,3 +874,4 @@
 .loyal-hero + .band { padding-top: 36px; }
 .loyal-app-shot { width: 300px; }
 @media (max-width: 880px) { .loyal-app-shot { width: 250px; } }
+#tSignup[hidden] { display: none; }
