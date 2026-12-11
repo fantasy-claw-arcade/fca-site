@@ -875,3 +875,7 @@
 .loyal-app-shot { width: 300px; }
 @media (max-width: 880px) { .loyal-app-shot { width: 250px; } }
 #tSignup[hidden] { display: none; }
+/* Blog post hero: vertical event video */
+.post-hero.post-hero-video { max-width: 420px; margin-left: auto; margin-right: auto; }
+.post-hero.post-hero-video video { display: block; width: 100%; height: auto; aspect-ratio: 9 / 16; border-radius: 16px; background: #000; }
+.post-hero.post-hero-video figcaption { margin-top: 10px; text-align: center; color: var(--muted, #cbbfc6); font-size: .9rem; }
