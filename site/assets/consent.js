@@ -44,7 +44,15 @@
   function ev(name, params) { if (window.gtag) window.gtag("event", name, params || {}); }
   function trackEvents() {
     if (tracked) return; tracked = true;
-    function lead(id) { var kind = FORMS[id] || "other"; ev(kind === "employment" ? "job_application" : "generate_lead", { form_type: kind, form_id: id || "" }); }
+    var lastLead = { id: null, t: 0 };
+    function lead(id) {
+      // HubSpot can report one submission through both listeners below; count it once.
+      var now = Date.now(); if (id === lastLead.id && now - lastLead.t < 5000) return; lastLead = { id: id, t: now };
+      var kind = FORMS[id] || "other", params = { form_type: kind, form_id: id || "" };
+      ev(kind === "employment" ? "job_application" : "generate_lead", params);
+      // Franchise inquiries get their own event so they can be a separate key event and Google Ads conversion.
+      if (kind === "franchise") ev("franchise_lead", { form_type: kind, form_id: id, page: location.pathname });
+    }
     window.addEventListener("hs-form-event:on-submission:success", function (e) {
       var d = e.detail || {}; lead(d.formId || (d.form && d.form.id) || "");
     });
